@@ -1,0 +1,20 @@
+[package]
+name = "laravel-rust-quebec-pia"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Quebec Law 25 privacy impact assessments (EFVP, ss. 3.3 and 17) for Laravel for Rust: project, outside-Quebec and research assessments, scored risks with residual levels, adequate protection, approval, periodic review and activities that need one"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-quebec-pia"
+keywords = ["laravel", "quebec", "law-25", "pia", "privacy"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust-quebec = { git = "https://github.com/jeffersongoncalves/laravel-rust-quebec" }
+laravel-rust-quebec-governance = { git = "https://github.com/jeffersongoncalves/laravel-rust-quebec-governance" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
