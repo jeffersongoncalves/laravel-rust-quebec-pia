@@ -2,6 +2,10 @@
 
 # Laravel Rust Quebec PIA
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-quebec-pia?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-quebec-pia/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-quebec-pia/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-quebec-pia/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-quebec-pia?style=flat-square)](LICENSE.md)
+
 Privacy impact assessments under Quebec Law 25 (évaluation des facteurs relatifs à la vie privée, EFVP) for [Laravel for Rust](https://laravel.com/rust): a project assessment (s. 3.3), one before communicating personal information outside Quebec (s. 17) or for research (s. 21). Score each risk (likelihood x impact, 1 to 3, LINDDUN threats) before and after the measures, record the opinion of the person in charge, conclude on adequate protection outside Quebec, approve the assessment and review it periodically. `candidates()` lists the [laravel-rust-quebec-governance](https://github.com/jeffersongoncalves/laravel-rust-quebec-governance) processing activities that likely still need one.
 
 Rust port of [jeffersongoncalves/laravel-quebec-pia](https://github.com/jeffersongoncalves/laravel-quebec-pia).
