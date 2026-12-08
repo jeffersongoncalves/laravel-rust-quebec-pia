@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-quebec-pia"
+name = "jeffersongoncalves-laravel-rust-quebec-pia"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -8,10 +8,13 @@ license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-quebec-pia"
 keywords = ["laravel", "quebec", "law-25", "pia", "privacy"]
 
+[lib]
+name = "laravel_rust_quebec_pia"
+
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
-laravel-rust-quebec = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-quebec" }
-laravel-rust-quebec-governance = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-quebec-governance" }
+jeffersongoncalves-laravel-rust-quebec = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-quebec" }
+jeffersongoncalves-laravel-rust-quebec-governance = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-quebec-governance" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 
