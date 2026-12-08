@@ -18,9 +18,9 @@ Rust port of [jeffersongoncalves/laravel-quebec-pia](https://github.com/jefferso
 
 ```toml
 [dependencies]
-laravel-rust-quebec = { git = "https://github.com/jeffersongoncalves/laravel-rust-quebec" }
-laravel-rust-quebec-governance = { git = "https://github.com/jeffersongoncalves/laravel-rust-quebec-governance" }
-laravel-rust-quebec-pia = { git = "https://github.com/jeffersongoncalves/laravel-rust-quebec-pia" }
+laravel-rust-quebec = "0.1"
+laravel-rust-quebec-governance = "0.1"
+laravel-rust-quebec-pia = "0.1"
 ```
 
 ```rust
